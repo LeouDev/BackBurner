@@ -21,7 +21,7 @@ cd LeouMouseFix
 open "Leou Mouse Fix.app"
 ```
 
-The build script compiles a native Apple Silicon/Intel-compatible macOS app on the Mac where it runs and locally ad-hoc signs the bundle. It does not download software, change Gatekeeper settings, or require a paid developer account. The app is not notarized; build it locally from this source rather than downloading a prebuilt copy from an unknown source.
+The build script compiles a native app for the Mac architecture where the build runs and locally ad-hoc signs the bundle. It does not download software, change Gatekeeper settings, or require a paid developer account. The app is not notarized; build it locally from this source rather than downloading a prebuilt copy from an unknown source.
 
 ## Accessibility permission
 
