@@ -6,21 +6,23 @@
 	objects = {
 		A10000000000000000000001 = {isa = PBXBuildFile; fileRef = A10000000000000000000002; };
 		A10000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		A10000000000000000000012 = {isa = PBXBuildFile; fileRef = A10000000000000000000013; };
+		A10000000000000000000013 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A10000000000000000000003 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Leou Mouse Fix.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		A10000000000000000000004 = {isa = PBXGroup; children = (A10000000000000000000005, A10000000000000000000006,); sourceTree = "<group>"; };
+		A10000000000000000000004 = {isa = PBXGroup; children = (A10000000000000000000005, A10000000000000000000013, A10000000000000000000006,); sourceTree = "<group>"; };
 		A10000000000000000000005 = {isa = PBXGroup; path = Sources; sourceTree = "<group>"; children = (A10000000000000000000002,); };
 		A10000000000000000000006 = {isa = PBXGroup; name = Products; sourceTree = "<group>"; children = (A10000000000000000000003,); };
 		A10000000000000000000007 = {isa = PBXNativeTarget; buildConfigurationList = A10000000000000000000008; buildPhases = (A10000000000000000000009, A1000000000000000000000A, A1000000000000000000000B,); buildRules = (); dependencies = (); name = "Leou Mouse Fix"; productName = "Leou Mouse Fix"; productReference = A10000000000000000000003; productType = "com.apple.product-type.application"; };
 		A10000000000000000000008 = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000C, A1000000000000000000000D,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 		A10000000000000000000009 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001,); runOnlyForDeploymentPostprocessing = 0; };
 		A1000000000000000000000A = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
-		A1000000000000000000000B = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A1000000000000000000000B = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000012,); runOnlyForDeploymentPostprocessing = 0; };
 		A1000000000000000000000E = {isa = PBXProject; attributes = {LastUpgradeCheck = 2660;}; buildConfigurationList = A1000000000000000000000F; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; mainGroup = A10000000000000000000004; productRefGroup = A10000000000000000000006; projectDirPath = ""; projectRoot = ""; targets = (A10000000000000000000007,); };
 		A1000000000000000000000F = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000010, A10000000000000000000011,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 		A10000000000000000000010 = {isa = XCBuildConfiguration; buildSettings = {MACOSX_DEPLOYMENT_TARGET = 13.0; SDKROOT = macosx; SWIFT_VERSION = 5.0;}; name = Debug; };
 		A10000000000000000000011 = {isa = XCBuildConfiguration; buildSettings = {MACOSX_DEPLOYMENT_TARGET = 13.0; SDKROOT = macosx; SWIFT_VERSION = 5.0;}; name = Release; };
-		A1000000000000000000000C = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGNING_ALLOWED = YES; CODE_SIGN_IDENTITY = "-"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Leou Mouse Fix"; INFOPLIST_KEY_LSUIElement = YES; MACOSX_DEPLOYMENT_TARGET = 13.0; PRODUCT_BUNDLE_IDENTIFIER = com.leou.mousefix; PRODUCT_NAME = "Leou Mouse Fix"; EXECUTABLE_NAME = LeouMouseFix; SWIFT_VERSION = 5.0;}; name = Debug; };
-		A1000000000000000000000D = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGNING_ALLOWED = YES; CODE_SIGN_IDENTITY = "-"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Leou Mouse Fix"; INFOPLIST_KEY_LSUIElement = YES; MACOSX_DEPLOYMENT_TARGET = 13.0; PRODUCT_BUNDLE_IDENTIFIER = com.leou.mousefix; PRODUCT_NAME = "Leou Mouse Fix"; EXECUTABLE_NAME = LeouMouseFix; SWIFT_VERSION = 5.0;}; name = Release; };
+		A1000000000000000000000C = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGNING_ALLOWED = YES; CODE_SIGN_IDENTITY = "-"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Leou Mouse Fix"; INFOPLIST_KEY_LSUIElement = YES; MACOSX_DEPLOYMENT_TARGET = 13.0; PRODUCT_BUNDLE_IDENTIFIER = com.leou.mousefix; PRODUCT_NAME = "Leou Mouse Fix"; EXECUTABLE_NAME = LeouMouseFix; SWIFT_VERSION = 5.0;}; name = Debug; };
+		A1000000000000000000000D = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGNING_ALLOWED = YES; CODE_SIGN_IDENTITY = "-"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Leou Mouse Fix"; INFOPLIST_KEY_LSUIElement = YES; MACOSX_DEPLOYMENT_TARGET = 13.0; PRODUCT_BUNDLE_IDENTIFIER = com.leou.mousefix; PRODUCT_NAME = "Leou Mouse Fix"; EXECUTABLE_NAME = LeouMouseFix; SWIFT_VERSION = 5.0;}; name = Release; };
 	};
 	rootObject = A1000000000000000000000E;
 }
